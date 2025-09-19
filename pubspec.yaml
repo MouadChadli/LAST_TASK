@@ -1,0 +1,38 @@
+name: bazar_books
+description: A Flutter book store app with onboarding, sign in/up, and home navigation.
+
+publish_to: 'none' 
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  
+  cupertino_icons: ^1.0.8
+
+ 
+  supabase_flutter: ^2.3.4
+
+  
+  flutter_dotenv: ^5.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/book/
+    - assets/authors/
+    - assets/vendors/
+    - assets/
+    - .env
+
